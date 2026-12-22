@@ -1,0 +1,169 @@
+{
+  "label": "synthetic_null",
+  "source": "synthetic",
+  "trend_strength": 0.0,
+  "markets": [
+    "MES",
+    "MGC"
+  ],
+  "fixed_params": [
+    16,
+    64
+  ],
+  "capital": 250000,
+  "slippage_ticks": 1.0,
+  "per_market": {
+    "MES": {
+      "rows": 4169,
+      "start": "2010-01-01",
+      "end": "2025-12-24",
+      "rolls": 64,
+      "fixed_params": {
+        "years": 16.54,
+        "ann_return_pct": -0.965,
+        "ann_vol_pct": 5.102,
+        "sharpe": -0.189,
+        "sortino": -0.268,
+        "max_drawdown_pct": -33.291,
+        "calmar": -0.029,
+        "var95_hist_pct": 0.456,
+        "var95_param_pct": 0.532,
+        "cvar95_hist_pct": 0.79,
+        "skew": 0.217,
+        "excess_kurtosis": 15.585,
+        "hit_rate_pct": 48.782,
+        "gross_sharpe": -0.146,
+        "cost_drag_pct_per_year": 0.222,
+        "contracts_traded_per_year": 264.029
+      },
+      "walk_forward_oos": {
+        "years": 10.33,
+        "ann_return_pct": -4.332,
+        "ann_vol_pct": 5.243,
+        "sharpe": -0.826,
+        "sortino": -1.108,
+        "max_drawdown_pct": -52.988,
+        "calmar": -0.082,
+        "var95_hist_pct": 0.497,
+        "var95_param_pct": 0.56,
+        "cvar95_hist_pct": 0.857,
+        "skew": -0.261,
+        "excess_kurtosis": 13.246,
+        "hit_rate_pct": 46.837,
+        "gross_sharpe": -0.76,
+        "cost_drag_pct_per_year": 0.347,
+        "contracts_traded_per_year": 413.032
+      },
+      "leaky_lookahead_sharpe": 0.174,
+      "plateau_best": "fast 16, slow x2",
+      "grid_best": "fast 16, slow x2"
+    },
+    "MGC": {
+      "rows": 4169,
+      "start": "2010-01-01",
+      "end": "2025-12-24",
+      "rolls": 96,
+      "fixed_params": {
+        "years": 16.54,
+        "ann_return_pct": 2.05,
+        "ann_vol_pct": 5.605,
+        "sharpe": 0.366,
+        "sortino": 0.562,
+        "max_drawdown_pct": -13.079,
+        "calmar": 0.157,
+        "var95_hist_pct": 0.496,
+        "var95_param_pct": 0.573,
+        "cvar95_hist_pct": 0.811,
+        "skew": 1.03,
+        "excess_kurtosis": 13.532,
+        "hit_rate_pct": 50.0,
+        "gross_sharpe": 0.383,
+        "cost_drag_pct_per_year": 0.099,
+        "contracts_traded_per_year": 133.223
+      },
+      "walk_forward_oos": {
+        "years": 10.33,
+        "ann_return_pct": 3.229,
+        "ann_vol_pct": 6.17,
+        "sharpe": 0.523,
+        "sortino": 0.786,
+        "max_drawdown_pct": -14.609,
+        "calmar": 0.221,
+        "var95_hist_pct": 0.576,
+        "var95_param_pct": 0.626,
+        "cvar95_hist_pct": 0.894,
+        "skew": 0.514,
+        "excess_kurtosis": 9.541,
+        "hit_rate_pct": 51.425,
+        "gross_sharpe": 0.534,
+        "cost_drag_pct_per_year": 0.064,
+        "contracts_traded_per_year": 86.806
+      },
+      "leaky_lookahead_sharpe": 0.658,
+      "plateau_best": "fast 64, slow x8",
+      "grid_best": "fast 64, slow x8"
+    }
+  },
+  "portfolio_fixed": {
+    "years": 16.54,
+    "ann_return_pct": 1.085,
+    "ann_vol_pct": 7.579,
+    "sharpe": 0.143,
+    "sortino": 0.213,
+    "max_drawdown_pct": -21.886,
+    "calmar": 0.05,
+    "var95_hist_pct": 0.719,
+    "var95_param_pct": 0.781,
+    "cvar95_hist_pct": 1.082,
+    "skew": 0.565,
+    "excess_kurtosis": 7.64,
+    "hit_rate_pct": 49.426,
+    "gross_sharpe": 0.185,
+    "cost_drag_pct_per_year": 0.32
+  },
+  "portfolio_walk_forward_oos": {
+    "years": 10.33,
+    "ann_return_pct": -1.104,
+    "ann_vol_pct": 8.177,
+    "sharpe": -0.135,
+    "sortino": -0.191,
+    "max_drawdown_pct": -39.193,
+    "calmar": -0.028,
+    "var95_hist_pct": 0.818,
+    "var95_param_pct": 0.852,
+    "cvar95_hist_pct": 1.212,
+    "skew": 0.132,
+    "excess_kurtosis": 5.805,
+    "hit_rate_pct": 49.287,
+    "gross_sharpe": -0.085,
+    "cost_drag_pct_per_year": 0.411
+  },
+  "portfolio_in_sample_best": {
+    "params": "16/64",
+    "sharpe": 0.206
+  },
+  "market_correlation": -0.0,
+  "monte_carlo_oos": {
+    "sims": 2000,
+    "actual_max_dd_pct": -39.19,
+    "median_max_dd_pct": -34.53,
+    "p5_worst_max_dd_pct": -66.96,
+    "p_sharpe_below_0": 0.669,
+    "sharpe_5_95": [
+      -0.66,
+      0.38
+    ]
+  },
+  "whites_reality_check": {
+    "statistic": 0.003968014167310107,
+    "p_value": 0.543,
+    "n_strategies": 15,
+    "best": "16/64"
+  },
+  "deflated_sharpe": {
+    "sharpe_annual": 0.206,
+    "sharpe_hurdle_annual": 0.359,
+    "deflated_sharpe_prob": 0.279,
+    "n_trials": 15
+  }
+}
